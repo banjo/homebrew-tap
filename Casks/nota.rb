@@ -1,6 +1,6 @@
 cask "nota" do
-  version "0.1.9"
-  sha256 "fb279463b10dc2f4a5fb04c21aef9bdb994bee3c262f73337a5907bde921dfd7"
+  version "0.1.11"
+  sha256 "87834e6715106ca14b1f68dec7386ad5a078a60219c1c4c73980619ef60d03cd"
 
   url "https://github.com/banjo/nota/releases/download/v#{version}/Nota-#{version}-arm64.zip"
   name "Nota"
