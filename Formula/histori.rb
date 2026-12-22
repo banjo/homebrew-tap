@@ -10,23 +10,23 @@ class Histori < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/banjo/histori/releases/download/v0.1.5/histori_0.1.5_darwin_arm64.tar.gz"
-      sha256 "2d5c750fa9ae842f66347d8f680548aa15bb190a80494f99fc3988eeaeb9caf6"
+      url "https://github.com/banjo/histori/releases/download/v0.1.6/histori_0.1.6_darwin_arm64.tar.gz"
+      sha256 "27269c52a194d493f839f8520a5906457b6bd13620c17d3a5e54efa7d7a28e07"
     end
     on_intel do
-      url "https://github.com/banjo/histori/releases/download/v0.1.5/histori_0.1.5_darwin_amd64.tar.gz"
-      sha256 "7a7bcd216c19da941b6b8ae856ae731a6490e13ceabb0b3745a1abfe7f051ebd"
+      url "https://github.com/banjo/histori/releases/download/v0.1.6/histori_0.1.6_darwin_amd64.tar.gz"
+      sha256 "2ef553083b84bf932f98fe9ae37313a4bf98fee29525c03445a9998ffdccdfe9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/banjo/histori/releases/download/v0.1.5/histori_0.1.5_linux_arm64.tar.gz"
-      sha256 "533e7d3d3148c743638d1f08a646cc9f54c362a1580aae1d08f33e51b7849f4c"
+      url "https://github.com/banjo/histori/releases/download/v0.1.6/histori_0.1.6_linux_arm64.tar.gz"
+      sha256 "818a7a2805c7bb7fee4529030678215f42bf07ced0c0388e59d0dfbab9aab660"
     end
     on_intel do
-      url "https://github.com/banjo/histori/releases/download/v0.1.5/histori_0.1.5_linux_amd64.tar.gz"
-      sha256 "e45b6daf77a5e85aca8bf63375b5a072797cf5ce1d9402dbaf23236c943957bf"
+      url "https://github.com/banjo/histori/releases/download/v0.1.6/histori_0.1.6_linux_amd64.tar.gz"
+      sha256 "3fcd56a284d2258e0a7e1cfa9969b88e923aa51682df84b0dca283598cdcf914"
     end
   end
 
